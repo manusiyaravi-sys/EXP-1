@@ -1,8 +1,8 @@
 ## EXPERIMENT NO. 1 – VERIFICATION OF KIRCHHOFF'S LAWS
 
-| **Name:** |  | **Reg. No.:** |  |
+| **Name:** | Manusiya R | **Reg. No.:** | 212225240083 |
 |---|---|---|---|
-| **Date:** | | **Batch / Section:** | |
+| **Date:** | 03-11-2026| 
 
 ---
 
@@ -88,6 +88,9 @@ Build the KVL and KCL circuits in Proteus using the same resistor values and sup
 |:---:|:---:|:---:|:---:|:---:|:---:|
 | Theoritical |  |  |  | | |
 | Practical | | | | | |
+<img width="1162" height="1514" alt="image" src="https://github.com/user-attachments/assets/7537b3cd-64e2-47d9-9b15-10108ed41c28" />
+<img width="1140" height="1514" alt="image" src="https://github.com/user-attachments/assets/da6d224a-bb25-4993-981c-a9f2df175a94" />
+<img width="1224" height="1599" alt="image" src="https://github.com/user-attachments/assets/56b382b6-003c-4602-ac2f-10b86f7a4a89" />
 
 ### B. KCL – Current measurements
 
@@ -105,6 +108,8 @@ According to KVL, **Vs = VR1 + VR2 + VR3**.
 Substitute the observed values and verify that the algebraic sum of the voltage drops is approximately equal to the supply voltage.
 
 *[ Paste the KVL calculation screenshot here ]*
+<img width="1208" height="1530" alt="image" src="https://github.com/user-attachments/assets/edad5163-db98-4d77-8d8d-d83943823e4a" />
+<img width="1269" height="1600" alt="image" src="https://github.com/user-attachments/assets/54a4732d-a52b-4e8b-b099-b786632374c1" />
 
 **Figure 5:** KVL calculation
 
